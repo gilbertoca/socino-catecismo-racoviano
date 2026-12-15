@@ -37,7 +37,6 @@
                     <attributes>
                         <toc>left</toc>
                         <icons>font</icons>
-                        <sectnums>true</sectnums>
                     </attributes>
                 </configuration>
                 <executions>

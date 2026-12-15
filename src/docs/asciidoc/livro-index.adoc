@@ -22,7 +22,7 @@ include::chapters/03-votos-do-parlamento.adoc[]
 include::chapters/04-sumario.adoc[]
 
 // Próximos capítulos (criados como esqueleto, ainda não traduzidos):
-// include::chapters/05-introducao-historica.adoc[]
+include::chapters/05-introducao-historica.adoc[]
 // include::chapters/06-prefacio-de-wissowatius.adoc[]
 // include::chapters/07-secao-1-das-sagradas-escrituras.adoc[]
 // include::chapters/08-secao-2-do-caminho-da-salvacao.adoc[]
