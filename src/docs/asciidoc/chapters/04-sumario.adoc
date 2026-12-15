@@ -1,0 +1,67 @@
+[preface]
+== Sumário
+
+[discrete]
+===== [Página sem número / Pág. 15 do PDF]
+
+[frame=none,grid=none,cols="4,>1"]
+|===
+| *INTRODUÇÃO HISTÓRICA* | i
+| Prefácio, por André Wissowatius e Joaquim Stegman, o Jovem | xcv
+
+2+| *SEÇÃO I.*
+| Das Sagradas Escrituras | 1
+| Cap. I.—Da Autenticidade das Sagradas Escrituras | ib.
+| Cap. II.—Da Suficiência das Sagradas Escrituras | 13
+| Cap. III.—Da Perspicuidade das Sagradas Escrituras | 17
+
+2+| *SEÇÃO II.*
+| Acerca do Caminho da Salvação | 20
+| Cap. I.—Das Razões da Revelação do Caminho da Salvação | ib.
+| Cap. II.—Acerca das Coisas que Constituem o Caminho da Salvação | 24
+
+2+| *SEÇÃO III.*
+| Do Conhecimento de Deus | 25
+| Cap. I.—Da Natureza de Deus | ib.
+| Cap. II.—Da Vontade de Deus | 48
+
+2+| *SEÇÃO IV.*
+| Do Conhecimento de Cristo | 51
+| Cap. I.—Da Pessoa de Cristo | ib.
+|===
+
+[discrete]
+===== [Página sem número / Pág. 16 do PDF]
+
+[frame=none,grid=none,cols="4,>1"]
+|===
+2+| *SEÇÃO V.*
+| Do Ofício Profético de Cristo | 168
+| Cap. I.—Dos Preceitos de Cristo que Ele Acrescentou à Lei | 173
+| Cap. II.—Dos Preceitos de Cristo Dados por Ele Separadamente | 239
+| Cap. III.—Do Batismo de Água | 249
+| Cap. IV.—Da Fração do Pão Sagrado | 263
+| Cap. V.—Da Promessa da Vida Eterna | 277
+| Cap. VI.—Da Promessa do Espírito Santo | 284
+| Cap. VII.—Da Confirmação da Vontade Divina | 295
+| Cap. VIII.—Da Morte de Cristo | 297
+| Cap. IX.—Da Fé | 320
+| Cap. X.—Do Livre-Arbítrio | 325
+| Cap. XI.—Da Justificação | 346
+
+2+| *SEÇÃO VI.*
+| Do Ofício Sacerdotal de Cristo | 349
+
+2+| *SEÇÃO VII.*
+| Do Ofício Régio de Cristo | 360
+
+2+| *SEÇÃO VIII.*
+| Da Igreja de Cristo | 369
+| Cap. I.—Da Igreja Visível | ib.
+| Cap. II.—Do Governo da Igreja de Cristo | 370
+| Cap. III.—Da Disciplina da Igreja de Cristo | 376
+| Cap. IV.—Da Igreja Invisível | 381
+
+| Índice de Textos Citados e Ilustrados | 385
+| Índice Geral | 396
+|===

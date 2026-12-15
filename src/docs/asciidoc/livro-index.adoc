@@ -1,0 +1,36 @@
+= Catecismo Racoviano
+Thomas Rees
+:doctype: book
+:lang: pt-BR
+:toc: left
+:toc-title: Conteúdo da Obra
+:toclevels: 3
+:icons: font
+:docinfo: shared
+:imagesdir: images
+:pdf-themesdir: {docdir}/themes
+:pdf-theme: custom
+
+include::chapters/00-frontispicio.adoc[]
+
+include::chapters/01-nota-sobre-a-traducao.adoc[]
+
+include::chapters/02-advertencia-do-tradutor.adoc[]
+
+include::chapters/03-votos-do-parlamento.adoc[]
+
+include::chapters/04-sumario.adoc[]
+
+// Próximos capítulos (criados como esqueleto, ainda não traduzidos):
+// include::chapters/05-introducao-historica.adoc[]
+// include::chapters/06-prefacio-de-wissowatius.adoc[]
+// include::chapters/07-secao-1-das-sagradas-escrituras.adoc[]
+// include::chapters/08-secao-2-do-caminho-da-salvacao.adoc[]
+// include::chapters/09-secao-3-do-conhecimento-de-deus.adoc[]
+// include::chapters/10-secao-4-do-conhecimento-de-cristo.adoc[]
+// include::chapters/11-secao-5-do-oficio-profetico.adoc[]
+// include::chapters/12-secao-6-do-oficio-sacerdotal.adoc[]
+// include::chapters/13-secao-7-do-oficio-regio.adoc[]
+// include::chapters/14-secao-8-da-igreja.adoc[]
+// include::chapters/15-indice-de-textos.adoc[]
+// include::chapters/16-indice-geral.adoc[]

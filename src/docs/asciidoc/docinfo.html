@@ -1,0 +1,17 @@
+<!-- Ajuste dos marcadores de pagina no HTML. Carregado via :docinfo: shared. -->
+<style>
+h5.discrete {
+  margin-top: 0;
+  margin-bottom: 0;
+  font-size: 0.85em;
+  font-weight: normal;
+  font-style: italic;
+  color: #8a8a8a;
+  line-height: 1.2;
+}
+
+/* remove o espaco do paragrafo imediatamente anterior ao marcador */
+div.paragraph:has(+ h5.discrete) p:last-child {
+  margin-bottom: 0;
+}
+</style>

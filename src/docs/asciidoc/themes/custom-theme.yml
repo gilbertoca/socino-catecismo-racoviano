@@ -1,0 +1,36 @@
+# Tema do PDF.
+#
+# Este arquivo estende o tema padrão do Asciidoctor PDF. Para personalizar,
+# descomente e ajuste as propriedades abaixo ou consulte a documentação:
+# https://docs.asciidoctor.org/pdf-converter/latest/theme/
+#
+# A referência a este tema está em livro-index.adoc:
+#   :pdf-themesdir: {docdir}/themes
+#   :pdf-theme: custom
+
+extends: default
+
+# Marcadores de pagina do original: discretos, em corpo menor e cinza.
+# Sao titulos de nivel 5 (=====) e nao entram no sumario.
+heading:
+  h5_font_size: 8.5
+  h5_font_color: '8A8A8A'
+  h5_font_style: italic
+  h5_margin_top: -12
+  h5_margin_bottom: 0
+
+# page:
+#   size: A5
+#   margin: [1.5in, 0.85in, 1.25in, 0.85in]
+#
+# base:
+#   font-family: Noto Serif
+#   font-size: 10.5
+#   line-height: 1.4
+#
+# heading:
+#   font-family: Noto Sans
+#   font-color: 333333
+#
+# title-page:
+#   text-align: center

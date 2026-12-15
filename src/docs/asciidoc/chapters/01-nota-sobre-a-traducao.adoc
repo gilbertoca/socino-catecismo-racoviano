@@ -1,0 +1,8 @@
+[preface]
+== Nota sobre esta Tradução
+
+Esta é uma tradução independente, em português brasileiro, da edição inglesa de *The Racovian Catechism, with Notes and Illustrations, translated from the Latin; to which is prefixed a Sketch of the History of Unitarianism in Poland and the Adjacent Countries* (Londres: Longman, Hurst, Rees, Orme e Brown, 1818), preparada por Thomas Rees a partir do texto latino do Catecismo Racoviano. O texto não passou por revisão editorial profissional nem por parecer especializado e pode conter erros e imprecisões. Correções e sugestões são bem-vindas.
+
+A tradução foi feita por Gilberto Caetano de Andrade, com auxílio de inteligência artificial (modelo DeepSeek V4.1 Flash Free, via OpenCode), empregada na tradução, na revisão e na conferência da paginação. A inteligência artificial não figura como coautora; a responsabilidade final pelo texto é do tradutor.
+
+Os marcadores "Página NN / Pág. NN do PDF" remetem à paginação impressa da edição de 1818 e às páginas do PDF digitalizado tomado como referência visual (Internet Archive, `racoviancatechis00rees`). O texto de apoio para a tradução foi extraído da digitalização `racoviancatechis00unse` (Princeton Theological Seminary, 2019), de OCR superior. O original está em domínio público; esta tradução é oferecida gratuitamente para estudo e edificação.
