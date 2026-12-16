@@ -1,4 +1,42 @@
 == Prefácio
 
-// TODO: traduzir as páginas 111–124 do PDF (páginas xcv–cviii impressas).
-// Prefácio de André Wissowatius e Joaquim Stegman, o Jovem.
+[discrete]
+===== [Página xcv / Pág. 111 do PDF]
+
+[Por André Wissowatius e Joaquim Stegman, o Jovem.]
+
+*AO LEITOR PIEDOSO,*
+
+*Saúde e graça da parte de Deus, o Pai, e de nosso Senhor Jesus Cristo.*
+
+Aqui publicamos um Catecismo, ou Instituto da Religião Cristã, extraído das Sagradas Escrituras, tal como é professado por nossa Igreja. Não se deve pensar que, por diferir em muitas coisas do padrão de todos os outros cristãos, ao enviá-lo ao público, diferindo eles em suas percepções sobre todos os assuntos, pretendemos, como que por um arauto, proclamar hostilidade, ou soar a trombeta para o combate e, como canta o poeta,
+
+[verse]
+____
+_Ære ciere viros, Martemque accendere cantu:_
+The warrior trumpet in the field to sound,
+With breathing brass to kindle fierce alarms.  DRYDEN.
+____
+
+Não foi sem razão que Hilário, bispo de Poitiers, se queixou amargamente, em tempos idos, de que, após o Concílio de Niceia, nada se escrevia senão CREDOS, e estes mesmo anualmente e mensalmente; "pelos quais", observa ele, "um após outro, somos mordidos até quase sermos devorados." O mesmo escritor, em outro lugar, chama os bispos da Gália de *beati* e *felices*, benditos e felizes, porque não tinham composto, nem recebido, nem reconhecido qualquer outra Confissão além daquela primeira e simplicíssima, que foi entregue à Igreja Universal desde os próprios dias dos apóstolos. Não é sem justa causa que muitos homens piedosos e eruditos se queixam também atualmente de que as Confissões e Catecismos que hoje se apresentam e publicam pelas diferentes Igrejas cristãs não são quase nada mais do que maçãs de Éris, trombetas
+
+[discrete]
+===== [Página xcvi / Pág. 112 do PDF]
+
+de discórdia, insígnias de inimizades imortais e facções entre os homens. A razão disto é que aquelas Confissões e Catecismos são propostos de tal maneira que a consciência fica por eles vinculada, que se impõe aos cristãos um jugo para jurar pelas palavras e opiniões dos homens; e que são estabelecidos como Regra de Fé, da qual todo aquele que dela se desvia no mínimo é imediatamente assaltado pelo raio de um anátema, é tratado como herege, como pessoa vilíssima e perniciosa, é excluído do céu, entregue ao inferno e condenado a ser atormentado com fogos infernais.
+
+Longe de nós esta disposição, ou antes esta loucura. Ao compor um Catecismo, não prescrevemos nada a ninguém: ao declarar nossas próprias opiniões, não oprimimos ninguém. Goze cada pessoa da liberdade de seu próprio juízo em religião; permita-se-nos apenas também expor nossa visão das coisas divinas, sem ferir nem caluniar os outros. Pois esta é a áurea Liberdade de Profetizar que os livros sagrados do Novo Testamento tão seriamente nos recomendam, e na qual somos instruídos pelo exemplo da Igreja apostólica primitiva. "Não apagueis o Espírito", diz o apóstolo (1 Tess. v. 19, 20); "não desprezeis as profecias; examinai tudo, retende o que é bom."
+
+Quão surdo está o mundo cristão, dividido como está em tantas seitas, tornado hoje aquele sacratíssimo aviso do apóstolo! — E quem sois vós, míseros mortais, que vos esforçais por abafar e extinguir o fogo do Espírito Santo naqueles em quem Deus houve por bem acendê-lo? Não é isto contender pertinazmente contra Deus? "Provocamos o Senhor? Somos nós mais fortes do que ele?" (1 Cor. x. 22.) Quem sois vós que desprezais ou invejais em outros o dom de Profecia, que supera quase todos os outros dons divinos? Por que não imitais antes Moisés, aquele
+
+[discrete]
+===== [Página xcvii / Pág. 113 do PDF]
+
+grande Mediador da Antiga Aliança, do que ninguém foi mais manso; e dizei com ele (Núm. xi. 29): "Oxalá todo o povo do Senhor profetizasse!" Quem sois vós que não permitis que os homens provem quer vossas próprias opiniões, quer as opiniões dos outros, para que o que é bom se retenha e o que é mau se rejeite; — mas quereis que vossos sentimentos sejam adotados sem exame ou indagação, e adorados com submissão servil, e que os sentimentos dos outros sejam rejeitados e condenados sem exame? "Acaso saiu de vós a palavra de Deus? Ou chegou apenas a vós?" (1 Cor. xiv. 36.) Só vós levais a chave do conhecimento, de sorte que nada nas Sagradas Escrituras se acha fechado por vós, nada selado; e que ninguém pode abrir o que vós fechais, ou fechar o que vós abris? Por que não vedes que um só é nosso mestre, a quem pertencem essas prerrogativas, — a saber, Cristo; mas que todos somos irmãos, a nenhum dos quais foi dada autoridade e domínio sobre a consciência de outro? Pois, embora alguns dos irmãos possam exceder outros em dons espirituais, contudo no que toca à liberdade e ao direito de filiação, todos são iguais.
+
+Mas, ao mesmo tempo que, com o apóstolo, sustentamos que o Espírito não deve ser apagado, nem as profecias desprezadas, não se deve pensar que advogamos a causa dos entusiastas, e que nos arrogamos inspirações divinas miraculosas, ou autoridade profética. Reconhecemos que já não existem agora tais dons miraculosos como os que a bondade divina, no primeiro surgimento da Igreja, derramou por Cristo, em medida plena e, por assim dizer, tríplice, a fim de que a novidade da religião cristã fosse, como por uma coluna, por eles sustentada. Não obstante, ninguém, segundo pensamos, afirmará que o braço do Senhor se encurtou, ou negará que o Espírito Santo é ainda concedido aos que creem em Cristo. Pois, embora aqueles
+
+[discrete]
+===== [Página xcviii / Pág. 114 do PDF]
+
+rios de água viva já não fluam agora do ventre dos crentes, — isto é, embora o Espírito Santo não seja dado em tanta abundância como antes; embora não se manifeste agora de maneira tão conspícua; embora não tenha, como outrora, tamanha eficácia que crie e produza novas propriedades nos homens; — basta que uma tal influência divina possa, no entanto, ser hoje esperada por todos os que invocam a Cristo com coração puro, que aperfeiçoe as faculdades que possuem por natureza, ou que adquiriram pela arte e pelo estudo; e que, com cuidado e diligência devidos, torne o espírito agudo e penetrante na busca do sentido das Sagradas Escrituras. Admitimos também que já não se enviam profetas cujas palavras devam ser tidas como oráculos divinos que seja ilícito rejeitar. Não assumimos, portanto, de modo algum tal autoridade para nós mesmos: — ao contrário, é exatamente isto o que reprovamos naquelas pessoas que colocam suas Confissões e Catecismos quase em pé de igualdade com os escritos dos profetas e apóstolos, de modo que nem sequer nos é permitido abrir os lábios contra eles. Cremos, no entanto, que existe atualmente tal dom de profecia, pelo qual os mais ocultos sentidos das Sagradas Escrituras podem ser penetrados, e a mente do Espírito Santo, por cuja autoridade foram escritas, pode ser em toda parte feliz e corretamente discernida: — dom que, embora seja muito importante, é contudo muito inferior em dignidade e excelência ao dom de profecia pelo qual se distinguiram os tempos dos apóstolos. Pois ao último acrescentou-se muito pouco de talento e esforço humanos; — mas o primeiro requer bastante. Os que são dotados de um não podem enganar-se naquilo que declaram em nome de Deus, — os que possuem o outro nunca estão isentos do perigo de errar. A razão é que as pessoas que possuem o último não são elas mesmas a causa principal das coisas que proferem, mas o Espírito Santo,
