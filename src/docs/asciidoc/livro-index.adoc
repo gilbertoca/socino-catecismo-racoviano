@@ -32,7 +32,7 @@ include::chapters/10-secao-4-do-conhecimento-de-cristo.adoc[]
 
 include::chapters/11-secao-5-do-oficio-profetico.adoc[]
 include::chapters/12-secao-6-do-oficio-sacerdotal.adoc[]
-// include::chapters/13-secao-7-do-oficio-regio.adoc[]
+include::chapters/13-secao-7-do-oficio-regio.adoc[]
 // include::chapters/14-secao-8-da-igreja.adoc[]
 // include::chapters/15-indice-de-textos.adoc[]
 // include::chapters/16-indice-geral.adoc[]
